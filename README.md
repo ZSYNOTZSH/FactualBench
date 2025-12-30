@@ -50,7 +50,7 @@ We adopt a model-based judgment strategy for evaluation, and [gpt-4-0125](https:
 
 ## Data Format
 
-Each sample in FactualBench consistes of a question $Q_i$ (question),
+Each sample in FactualBench consists of a question $Q_i$ (question),
 
 a standard answer $X_i^0$ (standard answer), 
 
@@ -73,7 +73,7 @@ and a domain $D_i$ it belongs to (domain).
 - The dataset is constructed from a publicly available Internet encyclopedia ([Baidu Baike](https://baike.baidu.com/)).
 - It may contain references to individuals, locations, or medical and physiological concepts that are publicly known.
 - The data is collected strictly for research purposes and without any intent to violate privacy or safety policies.
-- ⚠️Despite quality control efforts, the dataset may still contain inaccuracies or outdated facts (knowledge cutoff: 2025). **FactualBench should not be treated as an authoritative knowledge base!!!**
+- ⚠️ Despite quality control efforts, the dataset may still contain inaccuracies or outdated facts (knowledge cutoff: 2025). **FactualBench should not be treated as an authoritative knowledge base!!!**
 
 
 ## Citation
@@ -102,4 +102,5 @@ If you find this dataset useful, please cite:
     ISBN = "979-8-89176-335-7"
 }
 ```
+
 
